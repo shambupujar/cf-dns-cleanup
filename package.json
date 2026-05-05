@@ -1,0 +1,32 @@
+{
+  "name": "cf-dns-cleanup",
+  "version": "1.0.0",
+  "description": "Interactive Cloudflare DNS record cleanup tool for zone migration",
+  "type": "module",
+  "bin": {
+    "cf-dns-cleanup": "./src/cli.ts"
+  },
+  "scripts": {
+    "review": "tsx src/cli.ts review",
+    "export": "tsx src/cli.ts export",
+    "start": "tsx src/cli.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "cloudflare",
+    "dns",
+    "migration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "inquirer": "^13.4.2"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^6.0.3"
+  }
+}
